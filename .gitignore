@@ -1,0 +1,28 @@
+.env_private
+
+# ================================
+# Airflow-related ignores
+# ================================
+airflow/logs/
+airflow/airflow.db
+airflow/airflow.cfg
+airflow/unittests.cfg
+airflow/.airflowignore
+airflow/__pycache__/
+airflow/*.pid
+
+# If using local executor or sqlite for dev
+airflow/*.sqlite
+
+# ================================
+# Spark-related ignores
+# ================================
+spark/__pycache__/
+spark/.metastore_db/
+spark/*.log
+spark/*.out
+spark/tmp/
+spark/checkpoints/
+spark/target/
+spark/output/
+spark/eventLogs/
